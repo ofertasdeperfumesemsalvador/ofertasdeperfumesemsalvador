@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Grupo exclusivo de WhatsApp com as melhores ofertas de perfumes importados, cosméticos e maquiagem em Salvador-BA. Economize até 60% nas suas compras de beleza!">
+    <meta name="theme-color" content="#25D366">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    
+    <title>Ofertas de Perfumes em Salvador – Grupo WhatsApp Exclusivo</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+        
+        * {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        
+        body {
+            overflow-x: hidden;
+        }
+        
+        .whatsapp-green {
+            background-color: #25D366;
+        }
+        
+        .whatsapp-green-hover:hover {
+            background-color: #128C7E;
+        }
+        
+        .gold-accent {
+            color: #FFD700;
+        }
+        
+        .gold-bg {
+            background-color: #FFD700;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(180deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.9) 100%);
+        }
+        
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        .float-animation {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        .sticky-cta {
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+        
+        .sticky-cta.visible {
+            transform: translateY(0);
+        }
+        
+        .benefit-card {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        
+        .benefit-card:active {
+            transform: scale(0.98);
+        }
+        
+        .testimonial-card {
+            background: linear-gradient(145deg, #1a1a1a 0%, #2d2d2d 100%);
+        }
+        
+        /* Smooth scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1a1a1a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #FFD700;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-neutral-900 text-white antialiased">
+
+    <!-- HERO SECTION -->
+    <section class="relative min-h-screen flex flex-col justify-center items-center px-4 sm:px-6 overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <img src="http://static.photos/cosmetic/640x360/42" alt="Perfumes de luxo" class="w-full h-full object-cover opacity-40">
+            <div class="absolute inset-0 hero-gradient"></div>
+        </div>
+        
+        <!-- Content -->
+        <div class="relative z-10 w-full max-w-lg mx-auto text-center pt-20 pb-32">
+            <!-- Location Badge -->
+            <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-2 mb-6">
+                <i data-lucide="map-pin" class="w-4 h-4 text-yellow-400"></i>
+                <span class="text-sm font-medium text-gray-200">Salvador - BA</span>
+            </div>
+            
+            <!-- Main Headline -->
+            <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight mb-4 tracking-tight">
+                As Melhores Ofertas de <span class="gold-accent">Perfumes</span> e <span class="gold-accent">Cosméticos</span> de Salvador!
+            </h1>
+            
+            <!-- Subheadline -->
+            <p class="text-lg sm:text-xl text-gray-300 mb-3 leading-relaxed">
+                Receba <strong class="text-white">TODOS os dias</strong> promoções imperdíveis, cupons, queimas de estoque e achados exclusivos direto no seu WhatsApp!
+            </p>
+            
+            <!-- Local Context -->
+            <p class="text-base text-yellow-400 font-medium mb-8 flex items-center justify-center gap-2">
+                <i data-lucide="check-circle" class="w-5 h-5"></i>
+                Tudo pensado para quem mora em Salvador-BA
+            </p>
+            
+            <!-- Primary CTA -->
+            <a href="https://chat.whatsapp.com/FfIToNSnwcxLF9o5jAIOxB?mode=gi_t" class="inline-flex items-center justify-center gap-3 whatsapp-green text-white font-bold text-lg sm:text-xl px-8 py-5 rounded-full shadow-2xl shadow-green-500/30 pulse-animation active:scale-95 transition-transform min-h-[60px] w-full sm:w-auto min-w-[280px]">
+                <i data-lucide="message-circle" class="w-6 h-6"></i>
+                ENTRAR NO GRUPO AGORA
+                <i data-lucide="arrow-right" class="w-5 h-5"></i>
+            </a>
+            
+            <!-- Trust Indicators -->
+            <div class="mt-6 flex flex-wrap justify-center gap-4 text-xs text-gray-400">
+                <span class="flex items-center gap-1">
+                    <i data-lucide="shield-check" class="w-4 h-4 text-green-400"></i>
+                    100% Gratuito
+                </span>
+                <span class="flex items-center gap-1">
+                    <i data-lucide="users" class="w-4 h-4 text-yellow-400"></i>
+                    +2.000 membros
+                </span>
+                <span class="flex items-center gap-1">
+                    <i data-lucide="lock" class="w-4 h-4 text-blue-400"></i>
+                    Dados protegidos
+                </span>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 float-animation">
+            <i data-lucide="chevron-down" class="w-8 h-8 text-white/50"></i>
+        </div>
+    </section>
+
+    <!-- BENEFITS SECTION -->
+    <section class="py-16 px-4 sm:px-6 bg-neutral-900">
+        <div class="max-w-lg mx-auto">
+            <h2 class="text-2xl sm:text-3xl font-bold text-center mb-12">
+                Por que entrar no <span class="gold-accent">grupo exclusivo</span>?
+            </h2>
+            
+            <div class="grid gap-6">
+                <!-- Benefit 1 -->
+                <div class="benefit-card bg-neutral-800 rounded-2xl p-6 border border-neutral-700 flex items-start gap-4">
+                    <div class="bg-green-500/20 p-3 rounded-xl flex-shrink-0">
+                        <i data-lucide="percent" class="w-6 h-6 text-green-400"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg mb-1 text-white">Preços até 60% mais baratos</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">Descontos reais comparados às lojas físicas de shopping em Salvador.</p>
+                    </div>
+                </div>
+                
+                <!-- Benefit 2 -->
+                <div class="benefit-card bg-neutral-800 rounded-2xl p-6 border border-neutral-700 flex items-start gap-4">
+                    <div class="bg-yellow-500/20 p-3 rounded-xl flex-shrink-0">
+                        <i data-lucide="zap" class="w-6 h-6 text-yellow-400"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg mb-1 text-white">Ofertas relâmpago exclusivas</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">Promoções que duram poucas horas. Só quem está no grupo aproveita!</p>
+                    </div>
+                </div>
+                
+                <!-- Benefit 3 -->
+                <div class="benefit-card bg-neutral-800 rounded-2xl p-6 border border-neutral-700 flex items-start gap-4">
+                    <div class="bg-purple-500/20 p-3 rounded-xl flex-shrink-0">
+                        <i data-lucide="trending-up" class="w-6 h-6 text-purple-400"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg mb-1 text-white">Dicas do que está bombando</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">Descubra quais perfumes estão em alta nos bairros da capital baiana.</p>
+                    </div>
+                </div>
+                
+                <!-- Benefit 4 -->
+                <div class="benefit-card bg-neutral-800 rounded-2xl p-6 border border-neutral-700 flex items-start gap-4">
+                    <div class="bg-blue-500/20 p-3 rounded-xl flex-shrink-0">
+                        <i data-lucide="map-pin" class="w-6 h-6 text-blue-400"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg mb-1 text-white">Entrega rápida em Salvador-BA</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">Produtos em estoque com entrega em até 24h em Salvador.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOCIAL PROOF SECTION -->
+    <section class="py-16 px-4 sm:px-6 bg-neutral-950">
+        <div class="max-w-lg mx-auto">
+            <!-- Counter Badge -->
+            <div class="text-center mb-10">
+                <div class="inline-block bg-yellow-500/10 border border-yellow-500/30 rounded-2xl px-6 py-3 mb-4">
+                    <span class="text-yellow-400 font-bold text-3xl sm:text-4xl">+2.000</span>
+                    <p class="text-yellow-200/80 text-sm font-medium mt-1">pessoas já estão economizando!</p>
+                </div>
+                <p class="text-gray-400 text-sm">Últimas vagas disponíveis para novos membros</p>
+            </div>
+            
+            <h2 class="text-2xl sm:text-3xl font-bold text-center mb-8">
+                O que dizem os <span class="gold-accent">soteropolitanos</span>:
+            </h2>
+            
+            <!-- Testimonials Grid -->
+            <div class="grid gap-4">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card rounded-2xl p-5 border-l-4 border-green-500">
+                    <div class="flex items-center gap-1 mb-2">
+                        <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-200 mb-3 text-base">"Já peguei o perfume Malbec por R$140!  Foi sensacional!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-gradient-to-br from-purple-400 to-pink-400 rounded-full flex items-center justify-center text-white font-bold text-sm">MS</div>
+                        <div>
+                            <p class="font-semibold text-white text-sm">Mariana S.</p>
+                            <p class="text-xs text-gray-400">Pituba, Salvador</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card rounded-2xl p-5 border-l-4 border-yellow-500">
+                    <div class="flex items-center gap-1 mb-2">
+                        <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-200 mb-3 text-base">"Melhor grupo de ofertas que já entrei em Salvador! Já indiquei pra todos os meus amigos do trabalho."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-gradient-to-br from-blue-400 to-cyan-400 rounded-full flex items-center justify-center text-white font-bold text-sm">JV</div>
+                        <div>
+                            <p class="font-semibold text-white text-sm">João V.</p>
+                            <p class="text-xs text-gray-400">Barra, Salvador</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card rounded-2xl p-5 border-l-4 border-purple-500">
+                    <div class="flex items-center gap-1 mb-2">
+                        <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-200 mb-3 text-base">"Economizei mais de 150 no perfume Lili da minha mãe. A entrega foi rápida aqui no Rio Vermelho!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-gradient-to-br from-green-400 to-teal-400 rounded-full flex items-center justify-center text-white font-bold text-sm">CM</div>
+                        <div>
+                            <p class="font-semibold text-white text-sm">Carla M.</p>
+                            <p class="text-xs text-gray-400">Rio Vermelho, Salvador</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 4 -->
+                <div class="testimonial-card rounded-2xl p-5 border-l-4 border-pink-500">
+                    <div class="flex items-center gap-1 mb-2">
+                        <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                        <i data-lucide="star" class="w-4 h-4 text-yellow-400 fill-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-200 mb-3 text-base">"Entrega super rápida no Caminho das Árvores! Comprei na quinta e chegou na sexta de manhã. Top demais!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-gradient-to-br from-orange-400 to-red-400 rounded-full flex items-center justify-center text-white font-bold text-sm">PL</div>
+                        <div>
+                            <p class="font-semibold text-white text-sm">Pedro L.</p>
+                            <p class="text-xs text-gray-400">Caminho das Árvores, Salvador</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Member Count -->
+            <div class="mt-8 text-center">
+                <div class="inline-flex items-center gap-2 bg-neutral-800 rounded-full px-4 py-2 border border-neutral-700">
+                    <span class="relative flex h-3 w-3">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
+                    </span>
+                    <span class="text-sm font-medium text-gray-300">＋1.800 membros ativos agora</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- URGENCY SECTION -->
+    <section class="py-12 px-4 sm:px-6 bg-gradient-to-b from-neutral-950 to-neutral-900">
+        <div class="max-w-lg mx-auto text-center">
+            <div class="bg-red-500/10 border border-red-500/30 rounded-2xl p-6 animate-pulse">
+                <i data-lucide="flame" class="w-12 h-12 text-red-500 mx-auto mb-3"></i>
+                <h3 class="text-xl font-bold text-white mb-2">As melhores promoções saem em minutos!</h3>
+                <p class="text-gray-300 text-base">Não fique de fora das ofertas relâmpago. O estoque é limitado e os descontos acabam rápido em Salvador.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA SECTION -->
+    <section class="py-16 px-4 sm:px-6 bg-neutral-900 relative overflow-hidden">
+        <!-- Decorative Elements -->
+        <div class="absolute top-0 left-0 w-32 h-32 bg-yellow-500/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 right-0 w-40 h-40 bg-green-500/10 rounded-full blur-3xl"></div>
+        
+        <div class="max-w-lg mx-auto text-center relative z-10">
+            <h2 class="text-3xl sm:text-4xl font-extrabold mb-4 leading-tight">
+                Quer começar a <span class="gold-accent">economizar HOJE</span>?
+            </h2>
+            <p class="text-gray-400 mb-8 text-lg">Não perca tempo procurando promoções. Receba tudo pronto no seu WhatsApp!</p>
+            
+            <!-- Big CTA Button -->
+            <a href="https://chat.whatsapp.com/FfIToNSnwcxLF9o5jAIOxB?mode=gi_t" class="inline-block w-full sm:w-auto whatsapp-green text-white font-bold text-xl px-10 py-6 rounded-2xl shadow-2xl shadow-green-500/40 active:scale-95 transition-all mb-6 min-h-[70px] flex items-center justify-center gap-3">
+                <i data-lucide="message-circle" class="w-7 h-7"></i>
+                CLIQUE AQUI E ENTRE NO GRUPO DE OFERTAS
+            </a>
+            
+            <!-- Trust Text -->
+            <div class="space-y-2 text-sm text-gray-500">
+                <p class="flex items-center justify-center gap-2">
+                    <i data-lucide="check" class="w-4 h-4 text-green-500"></i>
+                    Grupo 100% gratuito
+                </p>
+                <p class="flex items-center justify-center gap-2">
+                    <i data-lucide="check" class="w-4 h-4 text-green-500"></i>
+                    Só promoções com estoque reduzido
+                </p>
+                <p class="flex items-center justify-center gap-2">
+                    <i data-lucide="check" class="w-4 h-4 text-green-500"></i>
+                    Sem spam, só ofertas reais
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black py-8 px-4 text-center border-t border-neutral-800">
+        <div class="max-w-lg mx-auto">
+            <div class="flex items-center justify-center gap-2 mb-4 text-gray-400">
+                <i data-lucide="map-pin" class="w-4 h-4"></i>
+                <span class="text-sm">Salvador - Bahia</span>
+            </div>
+            <p class="text-gray-600 text-xs leading-relaxed">
+                Grupo administrado com ❤️ por Angélilca e Régis<br>
+                Salvador – BA • 2025<br>
+                <span class="mt-2 block">Este site não tem vínculo com a Meta ou WhatsApp Inc.</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- STICKY FLOATING CTA (Hidden initially, shows on scroll) -->
+    <div id="stickyCta" class="fixed bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/90 to-transparent sticky-cta z-50 pointer-events-none">
+        <div class="max-w-lg mx-auto pointer-events-auto">
+            <a href="https://chat.whatsapp.com/FfIToNSnwcxLF9o5jAIOxB?mode=gi_t" class="flex items-center justify-center gap-3 whatsapp-green text-white font-bold text-lg px-6 py-4 rounded-full shadow-2xl shadow-green-500/50 active:scale-95 transition-transform w-full">
+                <i data-lucide="message-circle" class="w-6 h-6"></i>
+                Entrar no Grupo
+                <i data-lucide="arrow-right" class="w-5 h-5"></i>
+            </a>
+        </div>
+    </div>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+        
+        // Sticky CTA Logic - Show when scrolling up, hide when scrolling down
+        let lastScrollTop = 0;
+        const stickyCta = document.getElementById('stickyCta');
+        const heroSection = document.querySelector('section');
+        
+        window.addEventListener('scroll', function() {
+            let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            const heroHeight = heroSection.offsetHeight;
+            
+            // Only show sticky button after scrolling past hero and when scrolling up
+            if (scrollTop > heroHeight * 0.8) {
+                if (scrollTop < lastScrollTop) {
+                    // Scrolling up - show
+                    stickyCta.classList.add('visible');
+                } else {
+                    // Scrolling down - hide
+                    stickyCta.classList.remove('visible');
+                }
+            } else {
+                // In hero section - hide
+                stickyCta.classList.remove('visible');
+            }
+            
+            lastScrollTop = scrollTop;
+        }, { passive: true });
+        
+        // Add click tracking for analytics (optional enhancement)
+        document.querySelectorAll('a[href*="whatsapp.com"]').forEach(button => {
+            button.addEventListener('click', function() {
+                // Add a small delay to ensure the click registers before page change
+                this.style.transform = 'scale(0.95)';
+                setTimeout(() => {
+                    this.style.transform = '';
+                }, 150);
+            });
+        });
+    </script>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '26168387239423244');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=26168387239423244&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+</body>
+</html>
